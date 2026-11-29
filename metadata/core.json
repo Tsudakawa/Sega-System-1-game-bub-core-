@@ -1,0 +1,17 @@
+
+{
+    "min_firmware": "1.1.0-beta.4",
+    "metadata": {
+        "id": "Toadym.SegaSys1",
+        "name": "Sega System 1",
+        "author": "MiSTer / Toady M",
+        "version": "0.1.0",
+        "license": "GPL-3.0"
+    },
+    "bitstreams": [
+        {
+            "target": "gamebub_rev4",
+            "filename": "segasys1-gamebub_rev4.bit"
+        }
+    ]
+}

@@ -1,0 +1,143 @@
+
+{
+    "settings": [
+        {
+            "id": 8,
+            "label": "Demo Sound",
+            "address": "0x0",
+            "mask": "0xFFFFFFFE",
+            "type": "list",
+            "items": [
+                {"label": "On", "value": "0x0"},
+                {"label": "Off", "value": "0x1"}
+            ],
+            "default": "0x1"
+        },
+        {
+            "id": 0,
+            "label": "Button Layout",
+            "address": "0x0",
+            "mask": "0xFFFFFE3F",
+            "type": "list",
+            "items": [
+                {"label": "Default", "value": "0x0"},
+                {"label": "Type 1", "value": "0x40"},
+                {"label": "Type 2", "value": "0x80"},
+                {"label": "Type 3", "value": "0xC0"},
+                {"label": "Japan 1", "value": "0x100"},
+                {"label": "Japan 2", "value": "0x140"},
+                {"label": "Brain 1", "value": "0x180"},
+                {"label": "Brain 2", "value": "0x1C0"}
+            ],
+            "default": "0x0"
+        },
+        {
+            "id": 1,
+            "label": "Button 3 Trigger",
+            "address": "0x0",
+            "mask": "0xFFFFFDFF",
+            "type": "list",
+            "items": [
+                {"label": "L", "value": "0x0"},
+                {"label": "R", "value": "0x200"}
+            ],
+            "default": "0x0"
+        },
+        {
+            "id": 2,
+            "label": "Lives",
+            "address": "0x0",
+            "mask": "0xFFFFFFF9",
+            "type": "list",
+            "items": [
+                {"label": "3", "value": "0x6"},
+                {"label": "4", "value": "0x4"},
+                {"label": "5", "value": "0x2"}
+            ],
+            "default": "0x6"
+        },
+        {
+            "id": 3,
+            "label": "Difficulty",
+            "address": "0x0",
+            "mask": "0xFFFFFFDF",
+            "type": "list",
+            "items": [
+                {"label": "Hard", "value": "0x0"},
+                {"label": "Easy", "value": "0x20"}
+            ],
+            "default": "0x20"
+        },
+        {
+            "id": 4,
+            "label": "Bonus Life",
+            "address": "0x0",
+            "mask": "0xFFFFFFF7",
+            "type": "list",
+            "items": [
+                {"label": "Default", "value": "0x8"},
+                {"label": "Alternate", "value": "0x0"}
+            ],
+            "default": "0x8"
+        },
+        {
+            "id": 5,
+            "label": "Allow Continue",
+            "address": "0x0",
+            "mask": "0xFFFFFFEF",
+            "type": "list",
+            "items": [
+                {"label": "Off", "value": "0x0"},
+                {"label": "On", "value": "0x10"}
+            ],
+            "default": "0x10"
+        },
+        {
+            "id": 6,
+            "label": "Color Profile",
+            "address": "0x0",
+            "mask": "0xFFFFF3FF",
+            "type": "list",
+            "items": [
+                {"label": "Default", "value": "0x0"},
+                {"label": "Cold", "value": "0x400"},
+                {"label": "Warm", "value": "0x800"},
+                {"label": "Vivid", "value": "0xC00"}
+            ],
+            "default": "0x0"
+        },
+        {
+            "id": 7,
+            "label": "Tate",
+            "address": "0x0",
+            "mask": "0xFFFFEFFF",
+            "type": "list",
+            "items": [
+                {"label": "Off", "value": "0x0"},
+                {"label": "On", "value": "0x1000"}
+            ],
+            "default": "0x0"
+        },
+        {
+            "id": 12,
+            "label": "Save State",
+            "type": "action",
+            "address": "0x00002004",
+            "value": "0x1"
+        },
+        {
+            "id": 13,
+            "label": "Load State",
+            "type": "action",
+            "address": "0x00002008",
+            "value": "0x1"
+        },
+        {
+            "id": 15,
+            "label": "Reset",
+            "address": "0x2000",
+            "type": "action",
+            "value": "0x1"
+        }
+    ]
+}
